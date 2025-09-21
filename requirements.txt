@@ -1,0 +1,42 @@
+# Google Colab and Jupyter dependencies
+jupyter
+google-colab
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+
+# HTTP and API clients
+requests
+httpx
+websockets
+
+# Data handling
+pandas
+numpy
+matplotlib
+seaborn
+
+# Authentication and security
+cryptography
+keyring
+
+# Development and testing
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+
+# Logging and monitoring
+structlog
+loguru
+
+# Optional: For advanced remote connections
+paramiko
+fabric
+tunneling
+
+# Notebook utilities
+nbformat
+nbconvert
+ipywidgets
